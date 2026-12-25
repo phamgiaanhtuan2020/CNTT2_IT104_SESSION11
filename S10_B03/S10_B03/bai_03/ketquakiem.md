@@ -1,8 +1,4 @@
-# Kết quả tự kiểm — S10_B03 / bai_03 (Ô Mưa Phùn)
-
-- **Ngày kiểm:** YYYY-MM-DD
-- **Môi trường:** OS (`Windows` / `macOS` / `Linux`), trình duyệt & phiên bản DevTools
-- **Lệnh chạy script:** `python kiem_tra.py 2` (hoặc `py kiem_tra.py 2` / `python3 kiem_tra.py 2`)
+# Kết quả tự kiểm — S10_B03 / bai_03 
 
 ## 1. Script tự kiểm (`kiem_tra.py 2`)
 
